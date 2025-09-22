@@ -15,8 +15,11 @@ I’m a tech-savvy problem solver from Kerala, India. Currently, I’m diving de
 ### **Skills & Tech Stack**
 
 **Programming:** Python, Java, C, C++, JavaScript
+
 **Web Development:** Django, React, AngularJS, Bootstrap, Spring Boot
+
 **Databases:** MySQL, MongoDB, PostgreSQL
+
 **Tools & Platforms:** Git, GitHub, Jupyter Notebook, VS Code
 
 ---
