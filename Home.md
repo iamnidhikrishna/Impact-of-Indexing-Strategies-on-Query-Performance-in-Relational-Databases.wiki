@@ -2,8 +2,8 @@
 
 ## About this Research
 
-_Authors: Asna Anas (MCA Graduate), Vismaya R V (MCA Graduate), Nidhi Krishna P V (MCA Scholar)_
-_Guide: Nimisha_
+_Authors: [Asna Anas (MCA Graduate)](), [Vismaya R V (MCA Graduate)](), [Nidhi Krishna P V (MCA Scholar)](https://github.com/iamnidhikrishna/Impact-of-Indexing-Strategies-on-Query-Performance-in-Relational-Databases/wiki/Nidhi-Krishna-P-V)_
+_Guide: [Nimisha]()_
 
 A scientific investigation into the impact of database indexing on query performance. This project empirically tests the hypothesis that creating a B-tree index on a non-key column significantly reduces SELECT query execution time.
 
