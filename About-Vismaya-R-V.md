@@ -1,5 +1,3 @@
-### **About Vismaya R V**
-
 **Hey, I’m Vismaya R V**
 
 ( |  | )
