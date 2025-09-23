@@ -1,5 +1,3 @@
-### **About Asna Anas**
-
 **Hey, I’m Asna Anas**
 
 ( |  | )
