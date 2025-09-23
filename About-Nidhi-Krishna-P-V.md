@@ -1,5 +1,3 @@
-### **About Nidhi Krishna P V**
-
 **Hey, I’m Nidhi Krishna**
 
 (Researcher | Full-Stack Developer | Data Enthusiast)
