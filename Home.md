@@ -2,9 +2,7 @@
 
 ## About this Research
 
-_Authors: [Megha S (B.E. Computer Science and IT)](https://github.com/iamnidhikrishna/Impact-of-Indexing-Strategies-on-Query-Performance-in-Relational-Databases/wiki/About-Megha-S)_
-
-_[Nidhi Krishna P V (MCA Scholar)](https://github.com/iamnidhikrishna/Impact-of-Indexing-Strategies-on-Query-Performance-in-Relational-Databases/wiki/About-Nidhi-Krishna-P-V)_
+_Authors: [Megha S (B.E. Computer Science and IT)](https://github.com/iamnidhikrishna/Impact-of-Indexing-Strategies-on-Query-Performance-in-Relational-Databases/wiki/About-Megha-S)_ | _[Nidhi Krishna P V (MCA Scholar)](https://github.com/iamnidhikrishna/Impact-of-Indexing-Strategies-on-Query-Performance-in-Relational-Databases/wiki/About-Nidhi-Krishna-P-V)_
 
 _Guide: [Mr. Aravind A S (Assistant Professor, Christ Nagar College, Maranalloor, University of Kerala)](https://github.com/iamnidhikrishna/Impact-of-Indexing-Strategies-on-Query-Performance-in-Relational-Databases/wiki/About-Aravind-A-S)_
 
